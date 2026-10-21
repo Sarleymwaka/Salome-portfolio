@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salome Mwaka Chipa · Software developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><b>Salome Mwaka Chipa</b>
+  <div><a href="#work">Projects</a><a href="#path">Experience</a><a href="#moments">Moments</a><a href="#tools">Skills</a><a href="#contact">Contact</a><button class="link" id="theme" type="button">Dark / light</button></div>
+</nav>
+
+<header class="hero">
+  <div class="intro">
+  <h1><button id="hi" type="button" title="Tap me">Hello</button>,<br>I’m Salome.</h1>
+  <p class="lede">I’m a software developer in Mombasa. I like backend work, mobile apps, and building tools that solve problems people around me actually have. I also teach kids coding and robotics, which has made me better at explaining technical things simply.</p>
+  <p class="go"><a href="#work">See what I’ve built</a><a href="https://github.com/Sarleymwaka" target="_blank" rel="noopener">GitHub</a><a href="#contact">Email me</a></p>
+  </div>
+  <figure class="me"><img src="images/salome.jpg" alt="Salome smiling in a black dress against a yellow background"></figure>
+</header>
+
+<section id="work">
+  <h2>Things I’ve built</h2>
+  <p class="sub">Tap any screenshot to see it bigger.</p>
+
+  <article class="proj">
+    <div class="head"><h3>Sauti-Yetu</h3><p class="when">Hackathon project with Linda, July 2026</p></div>
+    <div class="pics"><button type="button" style="--r:-2deg" aria-label="Enlarge screenshot"><img src="images/sauti-yetu.jpg" alt="Sauti-Yetu public portal showing community hotspots, with a live Gemma 4 connection"></button></div>
+    <div class="body">
+      <p>Public feedback about county services is scattered across meetings, letters and social media, so nobody can say what people want fixed first. Sauti-Yetu lets residents report an issue by voice, photo or text, and shows publicly how long each issue has gone unaddressed.</p>
+      <p>I used Gemma 4 through the Google GenAI SDK. Function calling turns a complaint into a category, urgency, ward and summary, and text generation drafts formal NG-CDF funding proposals.</p>
+      <p class="stack">Gemma 4 · Google GenAI SDK · Streamlit</p>
+      <p><a href="https://sauti-yetu-6acxrivyrzexfj7dqemq8z.streamlit.app/" target="_blank" rel="noopener">Try the live app</a></p>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div class="head"><h3>School bus management system</h3><p class="when">Web app</p></div>
+    <div class="pics multi"><button type="button" style="--r:1.5deg" aria-label="Enlarge screenshot"><img src="images/bus-system.jpg" alt="School bus management dashboard listing each bus with its capacity and attendance buttons"></button><button type="button" style="--r:-1.5deg" aria-label="Enlarge screenshot"><img src="images/bus-overview.jpg" alt="Daily attendance overview listing each bus, its students and present or absent status, with a Download CSV button"></button><button type="button" style="--r:2deg" aria-label="Enlarge screenshot"><img src="images/bus-register.jpg" alt="Register Student form with name, grade and bus fields"></button></div>
+    <div class="body">
+      <p>A Django app that helps a school keep track of its buses. You register buses and students, assign students to buses by route, and mark attendance every day, all from one place.</p>
+      <p>I built the models, views and URL routing myself, and connected Supabase to store the student and bus records.</p>
+      <p class="stack">Python · Django · Supabase</p>
+      <p><a href="https://studentbusmanagement.onrender.com/" target="_blank" rel="noopener">Open the app</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="head"><h3>Hospital Connect</h3><p class="when">Android app</p></div>
+    <div class="pics phones"><button type="button" style="--r:-3deg" aria-label="Enlarge screenshot"><img src="images/hospital-home.jpg" alt="Hospital Connect home screen with appointments, messages and medical records"></button><button type="button" style="--r:2.5deg" aria-label="Enlarge screenshot"><img src="images/hospital-provider.jpg" alt="Healthcare provider dashboard with consultation scheduling and image sharing"></button></div>
+    <div class="body">
+      <p>An Android app that makes it easier for patients and healthcare providers to stay in touch. Patients see appointments, messages and records, and providers get their own dashboard.</p>
+      <p>It has secure sign-in with role-based access, using Firebase for registration, login and user data.</p>
+      <p class="stack">Kotlin · Firebase · Android Studio</p>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div class="head"><h3>Task manager API</h3><p class="when">Django REST Framework</p></div>
+    <div class="pics duo"><button type="button" style="--r:-2deg" aria-label="Enlarge screenshot"><img src="images/task-api-create.jpg" alt="Task List page of the Django REST framework browsable API with a form to add a task"></button><button type="button" style="--r:2deg" aria-label="Enlarge screenshot"><img src="images/task-api-list.jpg" alt="Task List API response showing two tasks as JSON with title, description and status"></button></div>
+    <div class="body">
+      <p>A REST API for managing a to-do list. Each task has a title, a description and a status, such as in progress or completed, and the API returns the list as JSON.</p><p>I built it and tried it out in the Django REST Framework browsable API, adding tasks with POST and reading them back with GET.</p><p class="stack">Python · Django REST Framework</p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="head"><h3>Authentication API</h3><p class="when">Backend practice project</p></div>
+    <div class="pics duo"><button type="button" style="--r:-2deg" aria-label="Enlarge screenshot"><img src="images/auth-register.jpg" alt="Register endpoint in the Django REST framework browsable API, rejecting a username that already exists"></button><button type="button" style="--r:2deg" aria-label="Enlarge screenshot"><img src="images/auth-login.jpg" alt="Login endpoint returning refresh and access tokens"></button></div>
+    <div class="body">
+      <p>User registration and login for a backend. Logging in returns an access token and a refresh token, and registering checks for duplicate usernames.</p><p>I also worked through password resets and how to separate the frontend pages from the API endpoints.</p><p class="stack">Python · Django · Django REST Framework</p>
+    </div>
+  </article>
+
+  <article class="proj flip">
+    <div class="head"><h3>Sarley’s Corner</h3><p class="when">Online shop design</p></div>
+    <div class="pics duo"><button type="button" style="--r:-2deg" aria-label="Enlarge screenshot"><img src="images/store-home.jpg" alt="Sarley’s Corner home page with a hero banner, browse by category and product cards"></button><button type="button" style="--r:2deg" aria-label="Enlarge screenshot"><img src="images/store-about.jpg" alt="Sarley’s Corner about page with a store banner and introduction"></button></div>
+    <div class="body">
+      <p>A storefront for a fashion shop selling handbags, shoes and perfumes. The home page has a hero banner, a browse-by-category section and product cards with discount and new tags, and there’s an about page.</p>
+    </div>
+  </article>
+</section>
+
+<section id="path">
+  <h2>Where I’ve worked and studied</h2>
+  <ul class="rows">
+    <li><span class="d">Oct 2025 to Feb 2026</span><div><strong>CodeHack Women in Tech Accelerator</strong><br>Pwani Teknowgalz
+      <p>I was selected for intensive training in Figma, Canva, Python, data analytics, AWS cloud, cybersecurity and Flutter. We learned through projects, in teams, with mentors.</p></div></li>
+    <li><span class="d">Oct 2023 to Jan 2024</span><div><strong>Backend developer attachment</strong><br>Alternate Ltd
+      <p>I helped build backend systems and APIs, and learned to debug, test and optimize code alongside senior engineers.</p></div></li>
+    <li><span class="d">2023 to 2024</span><div><strong>Leader, Umma Tech Hub</strong><br>Umma University
+      <p>I led workshops and hackathons for fellow students.</p></div></li>
+    <li><span class="d">2021 to 2025</span><div><strong>BSc Computer Science (Software Engineering)</strong><br>Umma University, Kajiado</div></li>
+    <li><span class="d">April 2026 to now</span><div><strong>Coding and robotics instructor</strong><br>Young Engineers Kenya, Mombasa
+      <p>Alongside the software work, I teach kids Scratch, LEGO robotics and the Bricks Challenge, Big Builders and GaliLego programmes. We use stories, games and building to explain balance, symmetry and energy. Every child builds, tests, fails, rebuilds, then explains their model.</p></div></li>
+  </ul>
+</section>
+
+<section id="moments">
+  <h2>Moments along the way</h2>
+  <p class="sub">Events, a certificate and some of the people from the journey so far. Tap a photo to see it bigger.</p>
+  <div class="moments"><figure><button type="button" style="--r:-2deg" aria-label="Enlarge photo"><img src="images/devfest.jpg" alt="DevFest Pwani attendee badge in front of a laptop"></button><figcaption>DevFest Pwani, November 2025</figcaption></figure><figure><button type="button" style="--r:2deg" aria-label="Enlarge photo"><img src="images/django-girls.jpg" alt="Hand holding a Django Girls name badge in front of the Django Girls+ Mombasa 2026 banner"></button><figcaption>Django Girls+ Mombasa, 2026</figcaption></figure><figure><button type="button" style="--r:-1.5deg" aria-label="Enlarge photo"><img src="images/certificate.jpg" alt="Salome holding her certificate of completion beside a Pwani Teknowgalz facilitator"></button><figcaption>Collecting my certificate at Pwani Teknowgalz</figcaption></figure><figure><button type="button" style="--r:1.5deg" aria-label="Enlarge photo"><img src="images/cohort.jpg" alt="Group photo of the accelerator cohort wearing kente stoles"></button><figcaption>With my accelerator cohort</figcaption></figure></div>
+</section>
+
+<section id="tools" class="tools">
+  <h2>What I work with</h2>
+  <p><b>Programming:</b> Python, Kotlin, C/C++, SQL, Scratch</p>
+  <p><b>Building:</b> Django, Flutter, Android Studio, Supabase, Firebase, REST APIs, Google GenAI SDK</p>
+  <p><b>Data and cloud:</b> Power BI, AWS, Oracle Cloud, Linux</p>
+  <p><b>Design and teaching:</b> Figma, STEM facilitation, classroom management, play-based learning</p>
+  <p><b>Certificates:</b> Scratch (TAISA), Python (Udacity), Power BI, Oracle Cloud, Cisco Cybersecurity</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Say hello</h2>
+  <p>I’m looking for software developer and backend roles. Write to me, I reply.</p>
+  <p><button class="copy" id="copy" type="button" data-email="mwakarw0@gmail.com">Copy my email</button> mwakarw0@gmail.com</p>
+  <p><a href="tel:+254745971133">+254 745 971 133</a> · <a href="https://linkedin.com/in/salome-chipa-53a784203" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Sarleymwaka" target="_blank" rel="noopener">GitHub</a></p>
+</section>
+<footer>Mombasa, Kenya</footer>
+</div>
+
+<dialog id="lb"><img alt=""></dialog>
+<script src="script.js" defer></script>
+</body>
+</html>
